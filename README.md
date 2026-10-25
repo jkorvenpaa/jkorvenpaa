@@ -10,9 +10,9 @@ I recently finished my studies at Hive Helsinki, building projects in systems pr
 
 - **C & Unix** — Memory management, multithreading, shell programming, signal handling · [Philosophers](https://github.com/jkorvenpaa/Philosophers), [Minishell](https://github.com/jkorvenpaa/minishell-Hive)
 - **C++ & Networking** — Object-oriented programming, sockets, client–server communication · [IRC server](https://github.com/jkorvenpaa/IRC-Server)
-- **TypeScript** — Interactive applications · [Blokus](YOUR_BLOKUS_URL), [Chess Viewer](https://github.com/jkorvenpaa/chessViewer)
+- **TypeScript** — Interactive applications · [Blokus](https://github.com/jkorvenpaa/ft_transcendence---Blokus-Online), [Chess Viewer](https://github.com/jkorvenpaa/chessViewer)
 - **Databases** — Data persistence · [Blokus](https://github.com/jkorvenpaa/ft_transcendence---Blokus-Online)
-- **Docker** — Containerization and networking
+- **Docker** — Containerization and networking [Inception](https://github.com/jkorvenpaa/Inception-42)
 
 <!--
 **jkorvenpaa/jkorvenpaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
